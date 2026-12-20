@@ -1,0 +1,5 @@
+label4,slides,good_tiles,used_tiles,median_used,slides_lt5,good_%
+Non cancer,22,866,594,28.0,1,31.2
+OPMD with dysplasia,33,674,594,13.0,1,24.7
+OPMD without dysplasia,51,1111,956,14.0,3,24.6
+OSCC,18,1010,528,28.5,0,30.4
