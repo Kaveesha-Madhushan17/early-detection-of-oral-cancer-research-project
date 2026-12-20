@@ -1,5 +1,5 @@
 label4,slides,cases,tiles,min_tiles,median_tiles,max_tiles
-Non cancer,21,21,2701,16,85.0,594
-OPMD with dysplasia,32,29,2679,30,52.0,260
-OPMD without dysplasia,50,49,4478,11,64.0,336
+Non cancer,22,22,2773,16,82.5,594
+OPMD with dysplasia,33,30,2728,30,50.0,260
+OPMD without dysplasia,51,50,4508,11,64.0,336
 OSCC,18,13,3319,36,116.0,504
