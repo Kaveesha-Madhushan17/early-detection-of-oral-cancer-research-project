@@ -1,0 +1,10 @@
+comparison,metric,diff_top10H_minus_mean,CI95,p_boot
+MAIN,macro_F1,0.003,-0.148 to +0.126,0.904
+MAIN,macro_AUC,0.008,-0.090 to +0.078,0.691
+MAIN,dysplasia_AUC,0.041,-0.092 to +0.189,0.565
+Phikon,macro_F1,0.033,-0.080 to +0.133,0.564
+Phikon,macro_AUC,0.025,-0.011 to +0.066,0.186
+Phikon,dysplasia_AUC,0.042,-0.043 to +0.121,0.306
+ResNet-50,macro_F1,-0.102,-0.209 to +0.007,0.065
+ResNet-50,macro_AUC,-0.058,-0.114 to -0.004,0.032
+ResNet-50,dysplasia_AUC,-0.073,-0.201 to +0.038,0.216

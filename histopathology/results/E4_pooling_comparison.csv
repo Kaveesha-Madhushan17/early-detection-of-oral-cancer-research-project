@@ -1,0 +1,20 @@
+setting,macro_F1,balanced_acc,macro_AUC,macro_F1_CI95,balanced_acc_CI95,macro_AUC_CI95,F1_repeat_range,dysplasia_AUC,pooling
+resnet50_imagenet_macenko,0.638,0.643,0.837,0.55-0.73,0.55-0.74,0.78-0.90,0.62-0.68,0.693,mean of all tiles
+MAIN: all deep (inner loop picks),0.612,0.609,0.811,0.49-0.72,0.50-0.72,0.72-0.88,0.56-0.65,0.648,mean of all tiles
+resnet50_imagenet,0.601,0.609,0.807,0.50-0.70,0.50-0.72,0.75-0.87,0.57-0.64,0.643,mean of all tiles
+phikon,0.598,0.587,0.808,0.46-0.73,0.46-0.73,0.74-0.88,0.53-0.66,0.676,mean of all tiles
+efficientnet_b0,0.591,0.583,0.804,0.48-0.69,0.47-0.69,0.72-0.88,0.54-0.62,0.618,mean of all tiles
+vit_b_16,0.589,0.584,0.796,0.43-0.72,0.43-0.71,0.69-0.88,0.49-0.67,0.657,mean of all tiles
+densenet121,0.583,0.587,0.81,0.45-0.71,0.46-0.72,0.73-0.88,0.51-0.65,0.669,mean of all tiles
+phikon_macenko,0.554,0.538,0.789,0.45-0.66,0.43-0.65,0.71-0.86,0.52-0.60,0.651,mean of all tiles
+swin_t,0.542,0.536,0.78,0.42-0.65,0.43-0.65,0.71-0.85,0.50-0.58,0.593,mean of all tiles
+colour (baseline),0.412,0.428,0.673,0.29-0.53,0.32-0.54,0.58-0.75,0.35-0.46,0.516,mean of all tiles
+resnet50_imagenet,0.498,0.493,0.749,0.40-0.59,0.39-0.60,0.68-0.82,0.48-0.52,0.571,mean of top 10 H tiles
+densenet121,0.556,0.555,0.802,0.44-0.66,0.44-0.67,0.71-0.88,0.52-0.59,0.625,mean of top 10 H tiles
+efficientnet_b0,0.531,0.513,0.767,0.40-0.66,0.39-0.67,0.67-0.86,0.48-0.61,0.565,mean of top 10 H tiles
+vit_b_16,0.547,0.546,0.792,0.43-0.66,0.43-0.67,0.72-0.86,0.49-0.60,0.576,mean of top 10 H tiles
+swin_t,0.529,0.536,0.756,0.42-0.63,0.43-0.65,0.68-0.83,0.49-0.58,0.524,mean of top 10 H tiles
+phikon,0.631,0.612,0.833,0.52-0.73,0.50-0.72,0.76-0.89,0.60-0.65,0.718,mean of top 10 H tiles
+resnet50_imagenet_macenko,0.531,0.532,0.771,0.42-0.62,0.42-0.64,0.70-0.84,0.49-0.55,0.652,mean of top 10 H tiles
+phikon_macenko,0.577,0.563,0.788,0.47-0.67,0.45-0.67,0.71-0.86,0.54-0.61,0.631,mean of top 10 H tiles
+MAIN: all deep (inner loop picks),0.615,0.599,0.819,0.49-0.73,0.48-0.73,0.74-0.89,0.57-0.66,0.689,mean of top 10 H tiles
