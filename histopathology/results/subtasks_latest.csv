@@ -1,0 +1,6 @@
+task,slides,cases,AUC,sensitivity,specificity,balanced_acc,macro_F1
+Lesion vs non-cancer,124,114,0.93 (0.83-0.99),0.98 (0.94-1.00),0.75 (0.54-0.93),0.86 (0.76-0.96),
+High risk (OPMD with + OSCC) vs low risk,124,114,0.75 (0.62-0.87),0.62 (0.42-0.79),0.74 (0.59-0.87),0.68 (0.56-0.80),
+OSCC vs rest,124,114,0.87 (0.76-0.97),0.63 (0.36-0.89),0.91 (0.82-0.98),0.77 (0.64-0.91),
+Dysplasia among OPMD (with vs without),84,80,0.65 (0.46-0.81),0.47 (0.26-0.70),0.74 (0.54-0.88),0.60 (0.43-0.75),
+Stage 2: OSCC / OPMD with / OPMD without (lesions only),102,92,0.74 (0.63-0.84),,,0.57 (0.45-0.71),0.57 (0.43-0.69)
