@@ -1,0 +1,10 @@
+# never push slide data
+*.svs
+*.aci
+*.bmp
+*.bin
+Tile*.jpg
+*.npz
+*.pt
+*.pth
+data/
